@@ -1,0 +1,36 @@
+title: SADP Documentation
+description: >-
+  User documentation for SADP, ByteMind's Sovereign Agentic Data Platform:
+  features, a complete use case, how-to guides and the privacy policy.
+url: https://bytemindtech.github.io
+baseurl: /sadp-docs
+lang: en
+
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-include-cache
+
+color_scheme: light
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+
+aux_links:
+  "Open the dashboard":
+    - "https://dashboard.bytemind.fr"
+  "ByteMind":
+    - "https://bytemind.fr"
+aux_links_new_tab: true
+
+footer_content: >-
+  © 2026 ByteMind Consulting ·
+  <a href="https://bytemindtech.github.io/sadp-docs/privacy/">Privacy policy</a> ·
+  <a href="mailto:contact@bytemind.fr">contact@bytemind.fr</a>
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
