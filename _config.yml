@@ -5,6 +5,7 @@ description: >-
 url: https://bytemindtech.github.io
 baseurl: /sadp-docs
 lang: en
+permalink: pretty
 
 remote_theme: just-the-docs/just-the-docs@v0.10.1
 plugins:
