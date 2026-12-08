@@ -24,7 +24,7 @@ the redemptions.
 
 ## Step 1 — Ask in the Chat
 
-A business user opens [Chat](features/chat/) → **New conversation** and writes in plain language:
+A business user opens [Chat]({{ site.baseurl }}/features/chat/) → **New conversation** and writes in plain language:
 
 > For Q4, I need to know which discount applies to each order line and the resulting net
 > price. Three discount types: percentage off, fixed promo price, and buy-X-get-Y. Only one
@@ -53,8 +53,8 @@ The PRD appears in the conversation. **No build starts until the user approves i
 ## Step 3 — Agents build it
 
 Once the PRD is approved, the Council delegates. Task cards appear in the chat, and the
-work is visible live in the [Timeline](features/timeline/) and in the feature's channel in
-[Discussions](features/discussions/):
+work is visible live in the [Timeline]({{ site.baseurl }}/features/timeline/) and in the feature's channel in
+[Discussions]({{ site.baseurl }}/features/discussions/):
 
 - The **data product architect** maps the sources to the medallion layers and classifies
   `customer_email` as personal data.
@@ -75,7 +75,7 @@ request.
 
 ## Step 4 — Gates and failures, out in the open
 
-The first attempts did not pass, and the platform showed it. The [Approval Center](features/approvals/)
+The first attempts did not pass, and the platform showed it. The [Approval Center]({{ site.baseurl }}/features/approvals/)
 listed failed tasks with the agent's reason, for example *"model `int_candidates` needs unique on its
 primary key"*, and the feature stayed in **Waiting Tests**. The tester and the data engineer
 iterated until the whole build passed:
@@ -83,12 +83,12 @@ iterated until the whole build passed:
 > **39 / 39** dbt nodes pass: 4 seeds, 7 models, 28 tests.
 
 The security review checked that no clear-text e-mail reached Bronze. The cost review checked
-the LLM spend in [Costs](features/costs/) against the feature's budget.
+the LLM spend in [Costs]({{ site.baseurl }}/features/costs/) against the feature's budget.
 
 ## Step 5 — Decide
 
 The feature reached the requester for the business decision. In the
-[Approval Center](features/approvals/), the user expanded it, reviewed the steps and the risk
+[Approval Center]({{ site.baseurl }}/features/approvals/), the user expanded it, reviewed the steps and the risk
 level, and chose **Approve**. The decision is recorded with their name.
 
 ## Step 6 — Run in production on a schedule
@@ -126,4 +126,4 @@ starts failing, it appears in *Models and tests not passing*.
 | Personal data masked at Bronze | Steps 2–4 |
 | Scheduled, tested, observable production runs | Steps 6–7 |
 
-Try it yourself with the [how-to guides](how-to/).
+Try it yourself with the [how-to guides]({{ site.baseurl }}/how-to/).

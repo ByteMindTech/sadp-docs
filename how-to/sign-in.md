@@ -29,7 +29,7 @@ A sign-in lasts up to 24 hours, and ends after 2 hours without activity.
 ## Open the tools
 
 Superset, Grafana, Airflow, MinIO and the other tools use the **same account**. Open them
-from the [Platform](../features/platform/) page. You are recognised without signing in
+from the [Platform]({{ site.baseurl }}/features/platform/) page. You are recognised without signing in
 again. What you can see depends on your role.
 
 ## Sign out
