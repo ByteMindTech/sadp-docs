@@ -1,7 +1,7 @@
 ---
 title: Data pipeline
 parent: Features
-nav_order: 10
+nav_order: 11
 ---
 
 # Data pipeline
@@ -12,7 +12,7 @@ Data moves through four layers. Each one adds a guarantee.
 
 | Layer | What it holds | Guarantee |
 |---|---|---|
-| **Raw** | Data as it arrived: files, database extracts, event streams | Nothing changed, for replay and audit |
+| **Raw** | Data as it arrived: files, database extracts, legacy migrations, event streams | Nothing changed, for replay and audit |
 | **Bronze** | Typed, cleaned staging models (`stg_*`) | **Personal data masked** |
 | **Silver** | Joined and enriched business entities (`int_*`) | **Quality-checked** |
 | **Gold** | Facts and dimensions (`fct_*`, `dim_*`) ready for BI and AI | The **only** layer consumers read |
@@ -39,13 +39,20 @@ tests fail does not move on.
 ## Where the results go
 
 After each run:
-- **Gold tables are exported to object storage** (MinIO, S3-compatible) as Parquet, one
+- **Gold tables are exported to object storage** (S3-compatible, hosted on the platform) as Parquet, one
   file per table per day (`<schema>/<table>/dt=<date>/<table>.parquet`), with a manifest
   of row counts.
 - A **pipeline snapshot** (tables per layer, row counts, test results) is published for the
   [medallion dashboard](../tools/#apache-superset).
 Gold tables are also **registered in the data catalog** (Unity Catalog) with their schema, so
 they can be found and their lineage traced.
+
+## Legacy sources
+
+Data from legacy systems, such as Oracle, SQL Server, Db2, Teradata, SAP and SAS, enters Raw
+through [legacy migrations](../legacy-migration/). It passes the same privacy gate into Bronze,
+where migrated tables are kept in **DuckLake**, and is then reconciled against its source.
+The [Migrations](../migrations/) page shows the result.
 
 ## Streaming
 

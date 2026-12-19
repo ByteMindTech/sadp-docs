@@ -1,7 +1,7 @@
 ---
 title: Track LLM costs
 parent: How-to guides
-nav_order: 6
+nav_order: 7
 ---
 
 # Track LLM costs

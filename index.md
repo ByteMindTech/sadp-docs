@@ -34,9 +34,14 @@ privacy designed in from the start.
 - **A governed pipeline.** Data flows through the medallion layers, Raw → Bronze → Silver →
   Gold. Personal data is masked when it enters Bronze, and only Gold is served to
   dashboards and AI.
+- **Legacy systems brought in, with proof.** Data from Oracle, SQL Server, Db2, Teradata,
+  SAP and SAS is copied into the pipeline, and legacy SQL and DataStage jobs are converted to
+  dbt. Each copy is [reconciled against its source]({{ site.baseurl }}/features/legacy-migration/){:target="_blank" rel="noopener"}
+  before it counts.
 - **Everything visible.** Every agent action appears in the
   [Timeline]({{ site.baseurl }}/features/timeline/){:target="_blank" rel="noopener"}, every LLM token in
-  [Costs]({{ site.baseurl }}/features/costs/){:target="_blank" rel="noopener"}, and the health of each component in
+  [Costs]({{ site.baseurl }}/features/costs/){:target="_blank" rel="noopener"}, every migration in
+  [Migrations]({{ site.baseurl }}/features/migrations/){:target="_blank" rel="noopener"}, and the health of each component in
   [Platform]({{ site.baseurl }}/features/platform/){:target="_blank" rel="noopener"}.
 
 ![The SADP dashboard home page]({{ site.baseurl }}/assets/images/home.png)
