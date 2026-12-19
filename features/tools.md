@@ -1,7 +1,7 @@
 ---
 title: Analytics and operations tools
 parent: Features
-nav_order: 11
+nav_order: 13
 ---
 
 # Analytics and operations tools
@@ -40,10 +40,16 @@ Monitoring dashboards:
 The schedulers. In Airflow, each pipeline is a DAG; its runs, task logs and retries are
 visible there. In Dagster, the same build appears as assets with their lineage.
 
-## MinIO
+## Object storage (MinIO console)
 
-S3-compatible object storage, hosted on the platform. Raw files land here, and Gold tables
-are exported here daily as Parquet.
+S3-compatible object storage, hosted on the platform. Raw files and legacy-migration extracts
+land here, migrated Bronze tables are stored here, and Gold tables are exported here daily
+as Parquet.
+
+The MinIO project was archived in 2026, and its images were withdrawn. SADP now runs
+**Silo**, the maintained fork of MinIO. Silo keeps MinIO's console, its S3 API and the
+SADP sign-in, and reads existing MinIO data as it is. The tool is still listed as **MinIO**
+and works as before.
 
 ## Redpanda Console
 

@@ -1,7 +1,7 @@
 ---
 title: AI agents and delivery gates
 parent: Features
-nav_order: 9
+nav_order: 10
 ---
 
 # AI agents and delivery gates
@@ -32,6 +32,11 @@ Each agent declares the **capability** it needs: deep reasoning, coding, or fast
 responses. It never names a vendor's model. The platform maps each capability to a model
 from a configurable list of providers, which can include models hosted on your own
 infrastructure.
+
+Agents also follow shared **skills**: written procedures for recurring kinds of work. For
+example, the data product architect, data engineer and data quality agents share the
+[legacy migration](../legacy-migration/) skill, which covers each of their parts in moving a
+legacy system into the platform.
 
 ## Delivery gates
 

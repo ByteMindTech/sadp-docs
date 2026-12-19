@@ -22,6 +22,7 @@ and served. One sign-in gives you both.
 | [Timeline](timeline/) | Every agent action in time order, filterable by feature, agent, status and date |
 | [Discussions and Event Log](discussions/) | The agents' working channels, and the raw platform event stream |
 | [Costs](costs/) | LLM tokens and spend by agent, model and period |
+| [Migrations](migrations/) | Each legacy migration's latest run, table by table: reconciled or not, and personal data masked or leaked |
 | [Platform](platform/) | Each component, what it does, and its live health; links to the tools |
 | [Settings](settings/) | Language, theme, currency, time zone, date format, and the model that answers the chat |
 
@@ -31,4 +32,5 @@ and served. One sign-in gives you both.
 |---|---|
 | [AI agents and delivery gates](agents/) | Fifteen specialised agents and the quality gates their work must pass |
 | [Data pipeline](data-pipeline/) | Raw → Bronze → Silver → Gold, privacy masking, tests, scheduling, storage |
-| [Analytics and operations tools](tools/) | Superset, Grafana, Airflow, Dagster, MinIO, Redpanda, MLflow — with single sign-on |
+| [Legacy data migration](legacy-migration/) | Move Oracle, SQL Server, Db2, Teradata, SAP, SAS and DataStage into the pipeline, with proof that the copy matches |
+| [Analytics and operations tools](tools/) | Superset, Grafana, Airflow, Dagster, object storage, Redpanda, MLflow — with single sign-on |

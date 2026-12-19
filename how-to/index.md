@@ -16,6 +16,7 @@ Short, task-focused guides.
 | Approve, reject or send back a feature | [Review and approve a feature](review-and-approve/) |
 | Find out what an agent did, or why something failed | [Follow and troubleshoot a feature](follow-a-feature/) |
 | Look at the data and the pipeline | [Explore the results](explore-results/) |
+| Know whether a legacy migration matches its source | [Check a legacy migration](check-a-migration/) |
 | Know what a feature costs | [Track LLM costs](track-costs/) |
 | Change language, theme, currency or model | [Personalise the dashboard](personalise/) |
 | Get my data or delete my account | [Exercise your privacy rights]({{ site.baseurl }}/privacy/#your-rights) |
