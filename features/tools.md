@@ -40,7 +40,7 @@ Monitoring dashboards:
 The schedulers. In Airflow, each pipeline is a DAG; its runs, task logs and retries are
 visible there. In Dagster, the same build appears as assets with their lineage.
 
-## Object storage (MinIO console)
+## Object storage (Silo console)
 
 S3-compatible object storage, hosted on the platform. Raw files and legacy-migration extracts
 land here, migrated Bronze tables are stored here, and Gold tables are exported here daily
@@ -48,12 +48,18 @@ as Parquet.
 
 The MinIO project was archived in 2026, and its images were withdrawn. SADP now runs
 **Silo**, the maintained fork of MinIO. Silo keeps MinIO's console, its S3 API and the
-SADP sign-in, and reads existing MinIO data as it is. The tool is still listed as **MinIO**
-and works as before.
+SADP sign-in, and reads existing MinIO data as it is.
+
+The Platform page lists it as **Silo**, and its console is at
+[silo.bytemind.fr](https://silo.bytemind.fr). The former address, `minio.bytemind.fr`, still
+works, so your bookmarks do too.
 
 ## Redpanda Console
 
 The event-streaming broker's console: topics, messages, consumer groups and the schema registry.
+
+Streaming is optional, and it is currently **stopped on the demo platform**. Opening the
+Redpanda console there shows an error page after sign-in.
 
 ## MLflow
 

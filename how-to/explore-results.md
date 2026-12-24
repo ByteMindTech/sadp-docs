@@ -26,7 +26,7 @@ Gold tables are exported every day to object storage as Parquet:
 sadp-gold/<schema>/<table>/dt=<YYYY-MM-DD>/<table>.parquet
 ```
 
-Open **MinIO** from the Platform page to browse them, if your role allows it. Any tool that
+Open **Silo** from the Platform page to browse them, if your role allows it. Any tool that
 reads Parquet can use them: DuckDB, pandas, Spark.
 
 ## The runs themselves

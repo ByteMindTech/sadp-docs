@@ -22,6 +22,9 @@ them.
 - **Profile required**: the component is optional and only runs when that deployment
   profile is enabled, for example `ml` or `dagster`.
 
+On the demo platform, Redpanda (streaming) and Qdrant (vector search) are currently stopped.
+Their cards are still listed, but their links lead to an error page.
+
 Filter by category: orchestration, storage, compute, streaming, security, monitoring or
 transformation.
 
