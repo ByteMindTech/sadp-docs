@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy policy
 
-*Last updated: 8 December 2026*
+*Last updated: 24 December 2026*
 {: .fs-3 .text-grey-dk-000 }
 
 This policy explains what personal data the SADP demonstration platform at
@@ -76,6 +76,12 @@ this demo. Selecting one does not send your data to them; the request goes to th
 These providers process the content under their own terms and privacy policies. Transfers
 outside the EU rely on the safeguards those providers offer, such as the EU–US Data Privacy
 Framework or standard contractual clauses.
+
+**Data class.** Each conversation has a data class, *internal* by default. Once you mark a
+conversation *sensitive* or *restricted*, its later messages can only go to a private model
+hosted in the EU or on-premises. If none is available, the message is refused, and it is not
+sent to the providers above. Messages sent before the change have already reached them. See
+[Data class]({{ site.baseurl }}/features/chat/#data-class).
 
 {: .warning }
 > **Do not enter real personal data, customer data or confidential information in the Chat
